@@ -25,3 +25,15 @@ spring:
     hibernate:
       ddl-auto: update
     show-sql: true
+  session:
+    jdbc:
+      initialize-schema: always
+logging:
+  level:
+    org:
+      springframework:
+        ai:
+          chat:
+            client:
+              advisor:
+                SimpleLoggerAdvisor: DEBUG
